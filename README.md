@@ -17,6 +17,7 @@ A curated list of **peer-reviewed conference and journal papers** on security an
   - [Speculative Decoding Security](#speculative-decoding-security)
   - [Attention & Inference Optimization](#attention--inference-optimization)
   - [Model Compression & Quantization](#model-compression--quantization)
+  - [Execution Integrity & Verification](#execution-integrity--verification)
 - [2. LLM Serving Security](#2-llm-serving-security)
   - [Multi-Tenant Isolation](#multi-tenant-isolation)
   - [Cache Poisoning](#cache-poisoning)
@@ -65,6 +66,13 @@ Security and privacy risks in the mechanisms used to execute and optimize model 
 
 - **[USENIX Security 2026]** *CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage* [[Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/li-na)]
   - `Target: Pruning, quantization, and weight clustering in deployed ML models` | `Attack: Membership inference / privacy leakage across compressed model versions`
+
+### Execution Integrity & Verification
+
+- **[NDSS 2027, to appear]** *Hardware-Rooted Inference-Time Verification for LLM Execution on Untrusted GPUs* (ARGUS) [[Paper](https://septlab.com/papers/argus.html)]
+  - `Target: LLM inference on untrusted GPUs` | `Defense: CPU confidential VM-based execution verification and signed receipts`
+- **[USENIX Security 2026]** *Trusting What You Cannot See: Auditable Fine-Tuning and Inference for Proprietary AI* (AFTUNE) [[Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/jin)]
+  - `Target: Outsourced cloud fine-tuning and inference` | `Defense: Execution traces and TEE-based spot-check auditing`
 
 ---
 
